@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій цифровий світ</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            color: #333333;
+        }
+
+        header {
+            background-color: #252525;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #252525;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: #f4c66a;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 10px;
+        }
+
+        article {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #252525;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+/* Розташування основних блоків */
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Основна частина */
+.content {
+    flex: 3;
+}
+
+/* Бічна панель */
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Картки */
+.cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 15px;
+}
+
+/* Трансформація карток */
+.card:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+/* Плавна зміна карток */
+.card {
+    transition: all 0.4s ease;
+}
+
+/* Плавна зміна кольору посилань */
+nav a {
+    transition: color 0.4s ease;
+}
+
+/* Оформлення карток */
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Оформлення зображень */
+article img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* Ефект при наведенні */
+article img:hover {
+    opacity: 0.85;
+    transition: 0.4s;
+}
+
+/* Оформлення посилань */
+article a {
+    color: #35445c;
+    text-decoration: none;
+}
+
+article a:hover {
+    color: #e3a83c;
+}
+
+<article>
+    <h2>Анімація CSS3</h2>
+    <p>Приклад руху елемента за допомогою CSS-анімації:</p>
+
+    <div class="animation-circle"></div>
+</article>
+
+/* Блок з анімацією */
+.animation-circle {
+    width: 65px;
+    height: 65px;
+    background-color: #e3a83c;
+    border-radius: 50%;
+    position: relative;
+    animation: circleMove 4s infinite alternate ease-in-out;
+}
+
+/* Ключові кадри анімації */
+@keyframes circleMove {
+    0% {
+        left: 0;
+        background-color: #e3a83c;
+    }
+
+    50% {
+        left: 120px;
+        background-color: #35445c;
+    }
+
+    100% {
+        left: 240px;
+        background-color: #e3a83c;
+    }
+}
+
+/* Блок з анімацією */
+.animation-circle {
+    width: 65px;
+    height: 65px;
+    background-color: #e3a83c;
+    border-radius: 50%;
+    position: relative;
+    animation: circleMove 4s infinite alternate ease-in-out;
+}
+
+/* Ключові кадри анімації */
+@keyframes circleMove {
+    0% {
+        left: 0;
+        background-color: #e3a83c;
+    }
+
+    50% {
+        left: 120px;
+        background-color: #35445c;
+    }
+
+    100% {
+        left: 240px;
+        background-color: #e3a83c;
+    }
+}
+
+/* Адаптація для планшетів і телефонів */
+@media (max-width: 768px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
+
+/* Додаткове оформлення */
+html {
+    scroll-behavior: smooth;
+}
+
+article {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Лабораторна робота № 4
+Технології використання CSS. Розширення CSS за допомогою СSS3</h1>
+        <p>Блог про технології, навчання та цікаві ідеї</p>
+    </header>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#about">Про блог</a>
+        <a href="#technology">Технології</a>
+<a href="#media">Мультимедіа</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <main id="home">
+
+       
+<main id="home">
+
+<article id="photo">
+    <h2>Комп'ютери у повсякденному житті</h2>
+
+    <p>
+        Комп'ютер допомагає виконувати багато завдань:
+        працювати з документами, створювати проєкти,
+        навчатися та знаходити нову інформацію.
+    </p>
+
+    <a href="https://www.wikipedia.org/" target="_blank">
+        <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+            alt="Робоче місце з комп'ютером"
+            width="100%">
+    </a>
+
+    <p>
+        <a href="https://www.wikipedia.org/" target="_blank">
+            Дізнатися більше про технології
+        </a>
+    </p>
+
+    <p>
+        <a href="index.html">Перейти на головну сторінку</a>
+    </p>
+
+    <p>
+        <a href="#home">Повернутися на початок</a>
+    </p>
+</article>
+
+    <section class="content">
+
+        <article id="about">
+            <h2>Ласкаво прошу!</h2>
+            <p>
+                Привіт! Це мій особистий блог, у якому я
+                ділюся цікавими думками про комп'ютери,
+                сучасні технології та навчання.
+            </p>
+        </article>
+
+        <article id="technology">
+            <h2>Технології навколо нас</h2>
+            <p>
+                Сьогодні комп'ютери та інтернет стали
+                важливою частиною нашого життя.
+                Завдяки їм можна навчатися, працювати,
+                знаходити потрібну інформацію та спілкуватися.
+            </p>
+        </article>
+
+        <h2>Мої захоплення</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>💻 Комп'ютери</h3>
+                <p>Цікавлюся комп'ютерною технікою та програмами.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 Інтернет</h3>
+                <p>Дізнаюся про нові можливості інтернету.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Навчання</h3>
+                <p>Вивчаю нові знання та корисні технології.</p>
+            </div>
+        </div>
+
+<article id="media">
+    <h2>Мультимедіа</h2>
+
+<article>
+    <h2>Анімація CSS3</h2>
+    <p>Приклад руху елемента за допомогою CSS-анімації:</p>
+
+    <div class="animation-circle"></div>
+</article>
+
+    <h3>Відео про технології</h3>
+
+    <video width="100%" controls>
+    <source src="./media/video.mp4" type="video/mp4">
+</video>
+
+    <h3>Аудіозапис</h3>
+
+    <audio controls>
+    <source src="./media/music.mp3" type="audio/mpeg">
+</audio>
+
+</article>
+
+    </section>
+
+    <aside>
+        <h2>Корисні сайти</h2>
+        <p><a href="https://www.google.com" target="_blank">Google</a></p>
+        <p><a href="https://www.youtube.com" target="_blank">YouTube</a></p>
+        <p><a href="https://www.w3schools.com" target="_blank">W3Schools</a></p>
+
+        <h3>Про блог</h3>
+        <p>Тут я збираю цікаву інформацію про цифровий світ.</p>
+    </aside>
+
+</main>
+
+    </main>
+
+    <footer id="contacts">
+        <p>Хоменко Даніель Едвард ІСОм-26з | 2026</p>
+    </footer>
+
+</body>
+</html>
